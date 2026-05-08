@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* paralex effect css  */
+
+.bg-img{
+    background-image: url(image/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcm0zMDktYWV3LTAxM18xXzEuanBn.webp);
+    width: 1350px;
+    height: 800px;
+    background-size: cover;
+    color: wheat;
+    background-attachment: fixed;
+    
+}
+
+.bg-solidd{
+    width: 1350px;
+    height: 800px;
+    background-color: blue;
+    color: aqua;
+    
+}
